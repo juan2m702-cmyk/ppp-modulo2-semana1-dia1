@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Esteban Montaño Naranjo
+Fecha: 16/05/2026
+Nombre de la rama: Juan Montaño
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,11 @@ En tu respuesta menciona al menos dos de estas ideas:
 - transparencia
 
 Respuesta:
+Yo creo que una comunidad necesita herramientas digitales porque ayudan a que las personas puedan comunicarse, 
+compartir ideas y participar más fácilmente en decisiones o problemas que afectan a todos. Además, permiten que 
+exista una mejor participación ciudadana, ya que más personas pueden opinar y proponer soluciones desde cualquier
+lugar. También es importante que la información se publique con lenguaje claro y responsabilidad, porque así se 
+evita la desinformación y los malentendidos dentro de la comunidad. Cuando las personas sienten que la información 
+es transparente y confiable, se fortalece más la confianza comunitaria. Pienso que las plataformas digitales bien 
+usadas también ayudan a mejorar la convivencia digital y a construir una cultura de paz, donde las personas puedan
+dialogar, respetar opiniones y resolver problemas de una mejor manera.

@@ -1,47 +1,73 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Esteban Montaño Naranjo
+Fecha: 16/05/2026
+Nombre de la rama: Juan Montaño
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta: Express.js es un framework que se usa para crear servidores y aplicaciones web de una
+manera más rápida y organizada. Básicamente, ayuda a manejar rutas, peticiones, respuestas y muchas funciones del
+backend sin tener que escribir tanto código desde cero.
+
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta: La diferencia básica es que Node.js es el entorno que permite ejecutar JavaScript fuera del navegador,
+especialmente para crear servidores y aplicaciones backend. En cambio, Express.js es un framework que funciona 
+sobre Node.js y facilita mucho el desarrollo de servidores y APIs. Básicamente, Node.js es la base que hace 
+funcionar el backend, mientras que Express agrega herramientas y funciones para programar de una manera más rápida,
+organizada y sencilla.
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: Sirve para descargar e instalar Express.js dentro de un proyecto de Node.js. Básicamente, agrega todas 
+las carpetas y archivos necesarios para poder usar Express en la aplicación.
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: Se usa para iniciar o ejecutar la aplicación del proyecto. Lo que hace es correr el servidor que fue 
+configurado en el archivo package.json, normalmente usando un archivo como server.js.
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta: Una ruta en Express.js es la dirección o camino que usa una aplicación para responder a una solicitud 
+del usuario. Básicamente, define qué debe pasar cuando alguien entra a una URL específica dentro del servidor.
+Por ejemplo, una ruta como /inicio puede mostrar una página principal, mientras que otra como /usuarios puede
+devolver información de usuarios. Las rutas ayudan a organizar las diferentes funciones de una aplicación web.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta: Una ruta GET se usa para solicitar u obtener información desde el servidor. Básicamente, sirve cuando
+el usuario quiere ver datos, páginas o contenido sin modificar nada dentro de la aplicación. Por ejemplo, cuando
+una persona entra a una página web o consulta una lista de usuarios, normalmente se utiliza una ruta GET para
+enviar esa información desde el servidor al navegador.
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta: Una ruta POST se usa para enviar información desde el usuario hacia el servidor. Generalmente se utiliza
+cuando una persona llena un formulario, crea una cuenta, inicia sesión o agrega datos a una aplicación. Por ejemplo,
+cuando alguien escribe su usuario y contraseña y presiona “iniciar sesión”, la ruta POST envía esos datos al 
+backend para que sean procesados y validados.
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta: req significa request o solicitud. En una ruta de Express.js, representa toda la información que el 
+usuario envía al servidor, como datos de formularios, parámetros, headers o información de la URL. Básicamente, req
+permite que el backend pueda leer y usar los datos que llegan desde el navegador o desde una aplicación.
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta: res significa response o respuesta. En una ruta de Express.js, se usa para enviar una respuesta desde 
+el servidor hacia el usuario o navegador. Por ejemplo, con res.send() el servidor puede mostrar un mensaje, 
+devolver datos o enviar una página después de procesar una solicitud.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: Express.js puede servir para crear servidores, páginas web y APIs que conectan a las personas de manera 
+rápida y organizada. Con Express se pueden desarrollar plataformas donde los usuarios publiquen mensajes, compartan 
+información o reciban avisos importantes en tiempo real. Por ejemplo, podría usarse para crear una página 
+comunitaria donde los vecinos publiquen noticias del barrio, reporten problemas o compartan eventos. Gracias al 
+backend, la información se puede guardar, organizar y mostrar a todos los usuarios de la plataforma.

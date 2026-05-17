@@ -1,28 +1,44 @@
 Temas actuales de comunicación digital – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Esteban Montaño Naranjo
+Fecha: 16/05/2026
+Nombre de la rama: Juan Montaño
 
 Lee los temas sugeridos por el docente de comunicaciones durante la clase y responde.
 
 1. ¿Qué tema actual se mencionó en la clase?
 Ejemplos: desinformación, IA generativa, confianza en noticias, convivencia digital, gobernanza de plataformas, violencia digital, participación juvenil.
 
-Respuesta:
+Respuesta: 
+La desinformación, tambien se mensiono la violencia digital y los rumores que causa crisis de confianza.
+
 
 2. ¿Por qué ese tema afecta la participación ciudadana?
 
-Respuesta:
+Respuesta: 
+La desinformación daña la participación ciudadana porque rompe la confianza y el respeto, elementos básicos para que una comunidad trabaje unida y crea en sus líderes. 
+Cuando circulan rumores o noticias falsas sin fuentes ni fechas, los espacios digitales se convierten en "campos de batalla" que generan peleas y miedo, lo que impide un diálogo 
+democrático sano. Además, si para frenar estos mensajes se recurre a la censura en lugar de a la educación, se corre el riesgo de silenciar las voces de la gente, transformando 
+un espacio que debería ser participativo en uno autoritario
 
 3. ¿Qué riesgo puede generar para una comunidad?
 
-Respuesta:
+Respuesta: 
+Un riesgo que puede generar para una comunidad es la desinformación, porque cuando se comparte información falsa o sacada de contexto, las personas pueden confundirse, crear 
+conflictos o tomar malas decisiones. También puede afectar la confianza entre los miembros de la comunidad y generar miedo o discusiones innecesarias. Además, si las plataformas 
+digitales o la Inteligencia Artificial se usan sin responsabilidad, pueden manipular opiniones o difundir contenido engañoso muy rápido, afectando la convivencia y la participación 
+sana dentro de la comunidad.
 
 4. ¿Qué acción responsable podría tomar una comunidad frente a ese tema?
 
 Respuesta:
+Una acción responsable que podría tomar una comunidad es verificar siempre la información antes de compartirla y promover el uso de fuentes confiables. También sería importante fomentar 
+el respeto y el diálogo dentro de las plataformas digitales para evitar conflictos o malentendidos. Además, la comunidad podría crear espacios donde las personas puedan aclarar dudas, 
+reportar información falsa y compartir contenido con lenguaje claro y responsable, ayudando así a fortalecer la confianza y la convivencia digital.
 
 5. ¿Cómo podría ayudar una plataforma digital comunitaria a informar mejor sobre ese tema?
 
 Respuesta:
+Una plataforma digital comunitaria podría ayudar mucho porque permitiría compartir información clara, organizada y verificada para todas las personas de la comunidad. Además, ayudaría a 
+evitar rumores o noticias falsas, ya que la información podría publicarse desde fuentes confiables y con fechas actualizadas. También serviría para que las personas hagan preguntas, den 
+propuestas o reporten problemas de manera más ordenada y respetuosa. De esa forma, habría mejor comunicación, más participación ciudadana y mayor confianza dentro de la comunidad.
